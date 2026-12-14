@@ -1,0 +1,30 @@
+name: Question
+description: You are not sure how something works.
+labels: ["question"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        The [documentation](https://getdailydev.app/en/docs/) explains every tool and has a filter at the top – it may already answer your question.
+  - type: textarea
+    id: question
+    attributes:
+      label: Your question
+    validations:
+      required: true
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform
+      options:
+        - Mac
+        - iPhone
+        - Both
+        - Not relevant
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version of DailyDev
+      placeholder: "1.3.0"

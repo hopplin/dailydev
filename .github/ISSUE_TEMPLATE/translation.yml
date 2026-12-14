@@ -1,0 +1,52 @@
+name: Wording or translation
+description: A text sounds wrong, stiff or untranslated in your language.
+title: "Wording: "
+labels: ["translation"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you. DailyDev is written in six languages, and a native speaker hears what we miss.
+  - type: dropdown
+    id: language
+    attributes:
+      label: Language
+      options:
+        - Deutsch
+        - English
+        - Español
+        - Français
+        - Italiano
+        - Polski
+    validations:
+      required: true
+  - type: dropdown
+    id: place
+    attributes:
+      label: Where is the text?
+      options:
+        - App on the Mac
+        - App on the iPhone
+        - Help in the app or documentation on the website
+        - Website
+        - App Store
+    validations:
+      required: true
+  - type: textarea
+    id: current
+    attributes:
+      label: The text as it is
+      description: Copy it, or say where to find it. A screenshot works too.
+    validations:
+      required: true
+  - type: textarea
+    id: better
+    attributes:
+      label: How it should read
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why?
+      description: Optional. A wrong term, the wrong tone, grammar?

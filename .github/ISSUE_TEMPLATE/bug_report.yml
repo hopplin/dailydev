@@ -1,0 +1,84 @@
+name: Bug report
+description: Something does not work as the documentation or the app says it should.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time. Issues are public: please remove access tokens, passwords, the content of protected notes, real invoices and customer data from text, files and screenshots.
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform
+      options:
+        - Mac
+        - iPhone
+        - Both
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version of DailyDev
+      description: "Mac: DailyDev › About DailyDev. iPhone: Settings app › General › iPhone Storage › DailyDev."
+      placeholder: "1.3.0"
+    validations:
+      required: true
+  - type: input
+    id: system
+    attributes:
+      label: Version of macOS or iOS
+      placeholder: "macOS 15.2, iOS 18.2"
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Where does it happen?
+      options:
+        - Convert (Base64, checksums)
+        - Generators (Lorem Ipsum, password, test data)
+        - Colors (color scale, gradient)
+        - Images (vectorize, SVG)
+        - Network (ping, DNS, port test, HTTP client)
+        - Files (table editor, file editor, e-invoice)
+        - Notes and iCloud sync
+        - Version control (history, files, remotes, tags, merge requests)
+        - Window, settings, help or something else
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: What did you do, one step per line?
+      placeholder: |
+        1. Open …
+        2. Choose …
+        3. …
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: What happened?
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: more
+    attributes:
+      label: Screenshots and anything else
+      description: Drag images here. Check them for secrets first.
+  - type: checkboxes
+    id: secrets
+    attributes:
+      label: Before you submit
+      options:
+        - label: This issue contains no tokens, passwords, protected notes, real invoices or customer data.
+          required: true

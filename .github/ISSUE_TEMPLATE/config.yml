@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Documentation
+    url: https://getdailydev.app/en/docs/
+    about: Every tool and every keyboard shortcut – the same help as in the app.
+  - name: Contact form
+    url: https://www.hopplin.com/en/#kontakt
+    about: For security problems and everything that should not be public.
